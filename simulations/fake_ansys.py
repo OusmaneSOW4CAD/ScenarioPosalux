@@ -5,7 +5,7 @@ stress = round(random.uniform(0, 250), 2)
 
 result = {
     "max_stress": stress,
-    "limit": 400
+    "limit": 40
 }
 
 with open("result.json", "w") as f:

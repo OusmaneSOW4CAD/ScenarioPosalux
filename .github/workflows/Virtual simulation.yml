@@ -25,7 +25,7 @@ jobs:
           pip install requests
 
       - name: Generate Fake ANSYS Result
-        run: python simulations/fake_ansys.py
+        run: python simulations/femto_mono_laser.py
 
       - name: Publish to Codebeamer
         env:
